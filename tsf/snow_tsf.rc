@@ -1,0 +1,5 @@
+// 雪翼五笔 · TSF DLL 资源
+// 只放一个图标：CTF 的 LanguageProfile\IconFile 指向本 DLL，Windows 的
+// 输入指示器（任务栏里的「中/英」）从这里取图标。图标由
+// assets/make_icon.py 生成，改图标就重跑那个脚本再构建。
+1 ICON "..\\assets\\snowwubi.ico"

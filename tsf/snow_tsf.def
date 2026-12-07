@@ -1,0 +1,6 @@
+LIBRARY SnowWubiTSF
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow
+    DllRegisterServer
+    DllUnregisterServer

@@ -1,0 +1,10 @@
+// 雪翼五笔安装程序资源：把要安装的文件直接嵌进 exe，做到单文件分发。
+// 资源编号与 setup.cpp 里的 kRes* 常量一一对应。
+
+1 24 "setup.manifest"
+1 ICON "..\\assets\\snowwubi.ico"
+
+100 RCDATA "..\\build\\SnowWubiTSF.dll"
+101 RCDATA "..\\assets\\snowwubi.lex"
+102 RCDATA "..\\build\\SnowWubiBar.exe"
+103 RCDATA "..\\assets\\snowpinyin.lex"
